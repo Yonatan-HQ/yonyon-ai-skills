@@ -12,6 +12,7 @@ Add `--skill <name>` to install one. Works with any agent that reads SKILL.md fi
 
 ## Skills
 
+- `agent-ready-scan`: check any business website for AI-agent readiness and get plain-language fixes. Free. Uses the public MCP server at `https://yonyon.ai/api/mcp`.
 - `ask-yonatan`: grounded answers about Yonatan's work, projects, services and fit. Uses `POST https://yonyon.ai/ask`.
 - `book-intro-call`: book a free 15-minute intro call. Opens `https://cal.com/yonyon`.
 - `browse-projects`: list his production AI projects with links. Uses `GET https://yonyon.ai/api/v1/projects`.
